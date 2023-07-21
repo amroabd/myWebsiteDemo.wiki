@@ -6,3 +6,6 @@
 
 Download app from store 
 [myapp](https//:play.google.con)
+
+# clone
+https://github.com/amroabd/myWebsiteDemo.wiki.git
